@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:phone_diary/homepage.dart';
-import 'package:phone_diary/model/provider.dart';
+import 'package:student_diary/homepage.dart';
+import 'package:student_diary/model/provider.dart';
 import 'package:provider/provider.dart';
 import 'package:url_launcher/url_launcher.dart';
 

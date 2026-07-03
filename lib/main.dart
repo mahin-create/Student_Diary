@@ -1,10 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:hive/hive.dart';
 import 'package:hive_flutter/adapters.dart';
-import 'package:phone_diary/homepage.dart';
-import 'package:phone_diary/model/dbservice.dart';
-import 'package:phone_diary/model/provider.dart';
-import 'package:phone_diary/model/user.dart';
+import 'package:student_diary/homepage.dart';
+import 'package:student_diary/model/dbservice.dart';
+import 'package:student_diary/model/provider.dart';
+import 'package:student_diary/model/user.dart';
 import 'package:provider/provider.dart';
 
 void main() async {

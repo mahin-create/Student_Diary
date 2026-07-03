@@ -1,5 +1,5 @@
 import 'package:hive/hive.dart';
-import 'package:phone_diary/model/user.dart';
+import 'package:student_diary/model/user.dart';
 
 class Dbservice {
   Box<User>? _userbox;

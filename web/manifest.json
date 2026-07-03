@@ -1,6 +1,6 @@
 {
-    "name": "phone_diary",
-    "short_name": "phone_diary",
+    "name": "student_diary",
+    "short_name": "student_diary",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

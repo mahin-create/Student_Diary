@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:phone_diary/model/dbservice.dart';
-import 'package:phone_diary/model/user.dart';
+import 'package:student_diary/model/dbservice.dart';
+import 'package:student_diary/model/user.dart';
 
 enum SortField { name, rollnumber }
+
 class UserProvider with ChangeNotifier {
-  
   final Dbservice _hiveService = Dbservice();
   final List<User> _users = [];
 
@@ -36,7 +36,7 @@ class UserProvider with ChangeNotifier {
     notifyListeners();
   }
 
-   void sort(SortField field, {bool ascending = true}) {
+  void sort(SortField field, {bool ascending = true}) {
     int modifier = ascending ? 1 : -1;
     switch (field) {
       case SortField.name:

@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:phone_diary/homepage.dart';
-import 'package:phone_diary/model/provider.dart';
-import 'package:phone_diary/model/user.dart';
+import 'package:student_diary/homepage.dart';
+import 'package:student_diary/model/provider.dart';
+import 'package:student_diary/model/user.dart';
 import 'package:provider/provider.dart';
 
 class Edituser extends StatefulWidget {
@@ -43,8 +43,8 @@ class _EdituserState extends State<Edituser> {
 
   @override
   void initState() {
-    namecontroller.text = widget.user.name ;
-    rollnumbercontroller.text = widget.user.rollnumber ;
+    namecontroller.text = widget.user.name;
+    rollnumbercontroller.text = widget.user.rollnumber;
     registernumbercontroller.text = widget.user.registernumber ?? '';
     departmentcontroller.text = widget.user.department ?? '';
     mobilecontroller.text = widget.user.mobilenumber ?? '';

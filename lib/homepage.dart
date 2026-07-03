@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:phone_diary/displayscreen.dart';
-import 'package:phone_diary/edituser.dart';
-import 'package:phone_diary/model/provider.dart';
-import 'package:phone_diary/useraddscreen.dart';
+import 'package:student_diary/displayscreen.dart';
+import 'package:student_diary/edituser.dart';
+import 'package:student_diary/model/provider.dart';
+import 'package:student_diary/useraddscreen.dart';
 import 'package:provider/provider.dart';
 
 class Homepage extends StatefulWidget {

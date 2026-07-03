@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:phone_diary/homepage.dart';
-import 'package:phone_diary/model/provider.dart';
-import 'package:phone_diary/model/user.dart';
+import 'package:student_diary/homepage.dart';
+import 'package:student_diary/model/provider.dart';
+import 'package:student_diary/model/user.dart';
 import 'package:provider/provider.dart';
 
 class Useraddscreen extends StatefulWidget {

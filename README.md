@@ -1,4 +1,4 @@
-# phone_diary
+# student_diary
 
 A new Flutter project.
 

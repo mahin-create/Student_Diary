@@ -1,4 +1,4 @@
-package com.example.phone_diary
+package com.example.student_diary
 
 import io.flutter.embedding.android.FlutterActivity
 
